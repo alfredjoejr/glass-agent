@@ -1,0 +1,5 @@
+{
+  "name": "Glass Agent",
+  "description": "An agentic AI with search capabilities and a glassmorphism interface.",
+  "requestFramePermissions": []
+}
